@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spherical-reasoner"
+version = "0.1.0"
+description = "Mechanism-isolated Kuramoto & Spherical Fixed-Point Recurrent Constraint Solvers on Disjoint Sudoku Orbits"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "torch>=2.4",
+    "numpy",
+]
+
+[project.optional-dependencies]
+experiments = ["matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["spherical_reasoner*"]

@@ -1,0 +1,295 @@
+{
+  "audit": {
+    "n_train_orbits": 26,
+    "n_val_orbits": 11,
+    "train_n": 16000,
+    "id": {
+      "n": 800,
+      "unique_pct": 100.0,
+      "orbit_overlap_sample100": 0,
+      "exact_sol_overlap": 0,
+      "train_lookup_baseline_pct": 0.0
+    },
+    "hard": {
+      "n": 800,
+      "unique_pct": 100.0,
+      "orbit_overlap_sample100": 0,
+      "exact_sol_overlap": 0,
+      "train_lookup_baseline_pct": 0.0
+    }
+  },
+  "models": {
+    "loop_softmax": {
+      "params": 269991,
+      "time_s": 41.1,
+      "id": {
+        "2": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 73.23,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 24.25,
+          "valid_board": 24.25,
+          "blank_acc": 88.68,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 18.12,
+          "valid_board": 18.12,
+          "blank_acc": 87.97,
+          "clue_pres": 99.49
+        },
+        "16": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 47.25,
+          "clue_pres": 70.88
+        },
+        "32": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 32.33,
+          "clue_pres": 62.04
+        }
+      },
+      "hard": {
+        "2": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 60.84,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 74.63,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 1.25,
+          "valid_board": 1.25,
+          "blank_acc": 75.57,
+          "clue_pres": 99.91
+        },
+        "16": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 40.02,
+          "clue_pres": 67.19
+        },
+        "32": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 28.73,
+          "clue_pres": 59.59
+        }
+      }
+    },
+    "loop_signed": {
+      "params": 269991,
+      "time_s": 42.6,
+      "id": {
+        "2": {
+          "exact_board": 2.12,
+          "valid_board": 2.12,
+          "blank_acc": 78.59,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 37.62,
+          "valid_board": 37.62,
+          "blank_acc": 91.87,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 85.25,
+          "valid_board": 85.25,
+          "blank_acc": 97.72,
+          "clue_pres": 100.0
+        },
+        "16": {
+          "exact_board": 94.75,
+          "valid_board": 94.75,
+          "blank_acc": 98.75,
+          "clue_pres": 100.0
+        },
+        "32": {
+          "exact_board": 95.0,
+          "valid_board": 95.0,
+          "blank_acc": 98.82,
+          "clue_pres": 100.0
+        }
+      },
+      "hard": {
+        "2": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 65.35,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 0.62,
+          "valid_board": 0.62,
+          "blank_acc": 78.53,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 39.5,
+          "valid_board": 39.5,
+          "blank_acc": 89.59,
+          "clue_pres": 100.0
+        },
+        "16": {
+          "exact_board": 69.88,
+          "valid_board": 69.88,
+          "blank_acc": 92.74,
+          "clue_pres": 100.0
+        },
+        "32": {
+          "exact_board": 77.12,
+          "valid_board": 77.12,
+          "blank_acc": 93.44,
+          "clue_pres": 100.0
+        }
+      }
+    },
+    "kuramoto_no_omega": {
+      "params": 269831,
+      "time_s": 46.5,
+      "id": {
+        "2": {
+          "exact_board": 6.62,
+          "valid_board": 6.62,
+          "blank_acc": 83.49,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 69.12,
+          "valid_board": 69.12,
+          "blank_acc": 96.39,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 97.62,
+          "valid_board": 97.62,
+          "blank_acc": 99.47,
+          "clue_pres": 100.0
+        },
+        "16": {
+          "exact_board": 98.88,
+          "valid_board": 98.88,
+          "blank_acc": 99.64,
+          "clue_pres": 100.0
+        },
+        "32": {
+          "exact_board": 99.38,
+          "valid_board": 99.38,
+          "blank_acc": 99.73,
+          "clue_pres": 100.0
+        }
+      },
+      "hard": {
+        "2": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 70.15,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 12.62,
+          "valid_board": 12.62,
+          "blank_acc": 86.06,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 77.5,
+          "valid_board": 77.5,
+          "blank_acc": 94.99,
+          "clue_pres": 100.0
+        },
+        "16": {
+          "exact_board": 87.88,
+          "valid_board": 87.88,
+          "blank_acc": 95.94,
+          "clue_pres": 100.0
+        },
+        "32": {
+          "exact_board": 89.5,
+          "valid_board": 89.5,
+          "blank_acc": 96.1,
+          "clue_pres": 100.0
+        }
+      }
+    },
+    "kuramoto_full": {
+      "params": 270471,
+      "time_s": 53.7,
+      "id": {
+        "2": {
+          "exact_board": 7.38,
+          "valid_board": 7.38,
+          "blank_acc": 83.6,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 66.75,
+          "valid_board": 66.75,
+          "blank_acc": 96.1,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 97.25,
+          "valid_board": 97.25,
+          "blank_acc": 99.4,
+          "clue_pres": 100.0
+        },
+        "16": {
+          "exact_board": 98.75,
+          "valid_board": 98.75,
+          "blank_acc": 99.56,
+          "clue_pres": 100.0
+        },
+        "32": {
+          "exact_board": 99.0,
+          "valid_board": 99.0,
+          "blank_acc": 99.59,
+          "clue_pres": 100.0
+        }
+      },
+      "hard": {
+        "2": {
+          "exact_board": 0.0,
+          "valid_board": 0.0,
+          "blank_acc": 69.87,
+          "clue_pres": 100.0
+        },
+        "4": {
+          "exact_board": 10.12,
+          "valid_board": 10.12,
+          "blank_acc": 85.62,
+          "clue_pres": 100.0
+        },
+        "8": {
+          "exact_board": 74.0,
+          "valid_board": 74.0,
+          "blank_acc": 94.07,
+          "clue_pres": 100.0
+        },
+        "16": {
+          "exact_board": 85.62,
+          "valid_board": 85.62,
+          "blank_acc": 95.34,
+          "clue_pres": 100.0
+        },
+        "32": {
+          "exact_board": 87.5,
+          "valid_board": 87.5,
+          "blank_acc": 95.41,
+          "clue_pres": 100.0
+        }
+      }
+    }
+  }
+}
